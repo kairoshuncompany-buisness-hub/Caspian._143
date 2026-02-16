@@ -1,3 +1,5 @@
+
+
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
@@ -7,6 +9,7 @@ import Products from "./pages/Products";
 import Special from "./pages/Special";
 import About from "./pages/About";
 import Contact from "./pages/Contact";
+import Upload from "./pages/Upload";   // ✅ Import upload page
 
 const App = () => {
   return (
@@ -20,6 +23,9 @@ const App = () => {
           <Route path="/special" element={<Special />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+
+          {/* Upload Route */}
+          <Route path="/upload" element={<Upload />} />
         </Routes>
       </div>
     </Router>
